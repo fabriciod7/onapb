@@ -1,0 +1,298 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777152446554,
+  "projectRoot": "C:\\Users\\Carreado\\Documents\\Proyectos\\onapb-v2",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "PHP",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "composer.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "vite",
+        "version": "7.0.7",
+        "category": "build"
+      }
+    ],
+    "packageManager": "composer",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": "npm run dev",
+    "scripts": {
+      "build": "vite build",
+      "dev": "vite"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "app",
+      "docs",
+      "public",
+      "scripts",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "app": {
+      "path": "app",
+      "purpose": "Application code",
+      "fileCount": 0,
+      "lastAccessed": 1777152446264,
+      "keyFiles": []
+    },
+    "bootstrap": {
+      "path": "bootstrap",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1777152446271,
+      "keyFiles": [
+        "app.php",
+        "providers.php"
+      ]
+    },
+    "config": {
+      "path": "config",
+      "purpose": "Configuration files",
+      "fileCount": 11,
+      "lastAccessed": 1777152446296,
+      "keyFiles": [
+        "app.php",
+        "auth.php",
+        "backup.php",
+        "cache.php",
+        "database.php"
+      ]
+    },
+    "database": {
+      "path": "database",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1777152446377,
+      "keyFiles": [
+        "database.sqlite"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1777152446382,
+      "keyFiles": []
+    },
+    "lang": {
+      "path": "lang",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777152446406,
+      "keyFiles": []
+    },
+    "macro": {
+      "path": "macro",
+      "purpose": null,
+      "fileCount": 4,
+      "lastAccessed": 1777152446424,
+      "keyFiles": [
+        "2 BOLETERÍA DIGITAL - MCP_Clubes.pdf",
+        "3 Propuesta Comercial Macro Click de Pago.pdf",
+        "6 Presentación Comercial Macro Click ACCESSIN.pdf",
+        "7 Presentación Comercial Macro Click BRIO.pdf"
+      ]
+    },
+    "misc": {
+      "path": "misc",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1777152446429,
+      "keyFiles": [
+        "analisis_requerimientos.md",
+        "ENSAYO_PRESENTACION.md",
+        "GESTION-JUGADORES.md",
+        "HOJA-DE-RUTA.md",
+        "MANUAL_USUARIO.md"
+      ]
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 11,
+      "lastAccessed": 1777152446432,
+      "keyFiles": [
+        "favicon copy.ico",
+        "favicon.ico",
+        "favicon.png",
+        "favicon_source.png",
+        "index.php"
+      ]
+    },
+    "resources": {
+      "path": "resources",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777152446474,
+      "keyFiles": []
+    },
+    "routes": {
+      "path": "routes",
+      "purpose": "Route handlers",
+      "fileCount": 2,
+      "lastAccessed": 1777152446475,
+      "keyFiles": [
+        "console.php",
+        "web.php"
+      ]
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 2,
+      "lastAccessed": 1777152446476,
+      "keyFiles": [
+        "extract-favicon.php",
+        "generate-pwa-icons.php"
+      ]
+    },
+    "storage": {
+      "path": "storage",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777152446484,
+      "keyFiles": []
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 2,
+      "lastAccessed": 1777152446486,
+      "keyFiles": [
+        "GUIA_TESTS.md",
+        "TestCase.php"
+      ]
+    },
+    "vendor": {
+      "path": "vendor",
+      "purpose": "Third-party code",
+      "fileCount": 1,
+      "lastAccessed": 1777152446489,
+      "keyFiles": [
+        "autoload.php"
+      ]
+    },
+    "app\\Models": {
+      "path": "app\\Models",
+      "purpose": "Data models",
+      "fileCount": 22,
+      "lastAccessed": 1777152446491,
+      "keyFiles": [
+        "AdminUser.php",
+        "Aficionado.php",
+        "CarouselItem.php"
+      ]
+    },
+    "app\\Services": {
+      "path": "app\\Services",
+      "purpose": "Business logic services",
+      "fileCount": 3,
+      "lastAccessed": 1777152446494,
+      "keyFiles": [
+        "FixtureService.php",
+        "NotificacionService.php",
+        "TournamentService.php"
+      ]
+    },
+    "database\\migrations": {
+      "path": "database\\migrations",
+      "purpose": "Database migrations",
+      "fileCount": 28,
+      "lastAccessed": 1777152446497,
+      "keyFiles": [
+        "0001_01_01_000000_create_users_table.php",
+        "0001_01_01_000001_create_cache_table.php",
+        "0001_01_01_000002_create_jobs_table.php"
+      ]
+    },
+    "lang\\vendor": {
+      "path": "lang\\vendor",
+      "purpose": "Third-party code",
+      "fileCount": 0,
+      "lastAccessed": 1777152446498,
+      "keyFiles": []
+    },
+    "public\\build": {
+      "path": "public\\build",
+      "purpose": "Build output",
+      "fileCount": 1,
+      "lastAccessed": 1777152446500,
+      "keyFiles": [
+        "manifest.json"
+      ]
+    },
+    "resources\\views": {
+      "path": "resources\\views",
+      "purpose": "View templates",
+      "fileCount": 2,
+      "lastAccessed": 1777152446505,
+      "keyFiles": [
+        "offline.blade.php",
+        "welcome.blade.php"
+      ]
+    },
+    "storage\\app": {
+      "path": "storage\\app",
+      "purpose": "Application code",
+      "fileCount": 1,
+      "lastAccessed": 1777152446506,
+      "keyFiles": []
+    },
+    "vendor\\bin": {
+      "path": "vendor\\bin",
+      "purpose": "Executable scripts",
+      "fileCount": 18,
+      "lastAccessed": 1777152446553,
+      "keyFiles": [
+        "carbon",
+        "carbon.bat",
+        "patch-type-declarations"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "public\\static\\kinetic-arena-v3.css",
+      "accessCount": 9,
+      "lastAccessed": 1777179434587,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

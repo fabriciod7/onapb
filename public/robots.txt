@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin
+Disallow: /recuperar
+Disallow: /api/
+Disallow: /storage/
+Disallow: /vendor/
+Allow: /
+
+Sitemap: https://onapb.com/sitemap.xml
